@@ -1,0 +1,22 @@
+{
+  "name": "ci-cd-node-app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shreyas-poojar/CI-CD-NODE-APP.git"
+  },
+  "bugs": {
+    "url": "https://github.com/shreyas-poojar/CI-CD-NODE-APP/issues"
+  },
+  "homepage": "https://github.com/shreyas-poojar/CI-CD-NODE-APP#readme"
+}
