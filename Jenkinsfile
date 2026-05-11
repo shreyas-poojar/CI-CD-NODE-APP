@@ -2,11 +2,12 @@ pipeline {
     agent any
 
     stages {
-        stage('Clone') {
-            steps {
-               git 'https://github.com/shreyas-poojar/CI-CD-NODE-APP.git'
-            }
-        }
+       stage('Clone'){
+    steps{
+        git branch: 'main',
+        url: 'https://github.com/shreyas-poojar/CI-CD-NODE-APP.git'
+    }
+}
         stage('install dependencies') {
             steps {
                 bat "npm install"
